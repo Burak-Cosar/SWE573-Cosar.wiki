@@ -45,4 +45,4 @@ Thanks to the ease of involvement and active usage of the tool, also backed by t
 
 ## Conclusion
 
-Black "The Uncompromising Code Formatter" is a helpful tool for developers, and their target audience's being developers, naturally, provides them with a strong community presence. The owners and contributors of the project make good use of GitHub to make sure that the documentation and structure of the project is presentable and clear. In my research, I was in search of a product that is very useful in nature, has a history and future, and big community; Black checks all these boxes in a decent manner. 
+Black "The Uncompromising Code Formatter" is a helpful tool for developers. The target audience being developers, naturally, comes with the advantage of a strong community presence. The owners and contributors of the project make good use of GitHub to make sure that the documentation and structure of the project is presentable and clear. In my research, I was in search of a product that is very useful in nature, has a history and future, and big community; Black checks all these boxes in a decent manner. 
