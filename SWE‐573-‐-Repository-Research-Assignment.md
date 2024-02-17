@@ -1,1 +1,0 @@
-# Black, "The Uncompromising Code Formatter"
