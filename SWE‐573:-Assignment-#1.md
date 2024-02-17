@@ -18,3 +18,35 @@ After this overview, I decided to look for a repository that:
 
 [Black](https://github.com/psf/black) is a Python code formatter that aims to help developers improve their productivity by presenting them a means to automatically format their code, as can be quoted from their introduction:
 > You will save time and mental energy for more important matters.
+
+I find this repository a successful one in its execution both in terms of repository management and the product itself.
+
+I would like to explain why I find this repository a successful one per the sub-topics listed below.
+
+### Introduction & ReadMe
+
+When you get into the Black repository, the main folder greets you, below which the ReadMe file introduces the project to you, as expected from and usual to many GitHub repositories.
+
+The ReadMe file is written in a certain order where the project is introduced, installation and usage instructions are provided, style and configuration are unveiled, and then some other topics that may be interesting to the community are included (testimonials, license, contributions, code of conduct etc.). Simply by going over the Readme file, a user knows what to expect, the level of credibility of the project and how to contribute to the project (if the user wishes to). 
+
+### Clear Set of Instructions
+
+The repository contains clear set of instructions regarding following topics: contribution, usage, changes, security, license, citations. In my point of view, detailed and specific instructions make it possible for community to be involved in the project in a swift manner. 
+
+### The Project History & Activity
+
+I found that the initial release of this project dates back to Mar 14, 2019, and it is still under development in various areas of improvement. As expected from any useful such product, this tool is actively in use, naturally used by developers, which keeps and will keep the project active unless a better alternative is introduced.
+
+### Community Involvement
+
+As explained in above topics, the project has a very good infrastructure to have an active community in two main ways; the tool being efficient & useful and clear instructions that enable involvement.
+
+Thanks to the ease of involvement and active usage of the tool, also backed by the advantage that the users are naturally developers themselves, the product is actively in constant testing. In a sense, the most of the community is potentially both the users and  contributors of the project. This fact is easily observable in the [issues section of the repository](https://github.com/psf/black/issues).
+
+
+In making the decision that Black is the repository of my choice, certain indicators played roles:
+* Clean, organized, explanatory ReadMe file
+* A project with history (from 2019) and still in progress
+* Clear instructions for contribution, usage, changes, security, license, citations etc.
+* Issues are organized, and the project is getting community support for the issues
+*   it is continuously being tested by real-life usage scenarios, and the community both as users and contributors  
