@@ -14,7 +14,7 @@ After this overview, I decided to look for a repository that:
 * has a community that both contributes and makes use of the product
 * not very recent in its foundation but still a work in progress
 
-## The Repository: Black
+## About The Repository: Black
 
 [Black](https://github.com/psf/black) is a Python code formatter that aims to help developers improve their productivity by presenting them a means to automatically format their code, as can be quoted from their introduction:
 > You will save time and mental energy for more important matters.
