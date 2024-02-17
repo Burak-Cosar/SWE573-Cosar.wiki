@@ -14,5 +14,5 @@ After this overview, I decided to look for a repository that:
 * has a community that both contributes and makes use of the product
 * not very recent in its foundation but still a work in progress
 
-## The Repository: Black
+## The Repository: [Black](https://github.com/psf/black)
 
