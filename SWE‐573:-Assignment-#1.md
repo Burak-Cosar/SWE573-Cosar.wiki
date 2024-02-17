@@ -42,3 +42,7 @@ I found that the initial release of this project dates back to Mar 14, 2019, and
 As explained in above topics, the project has a very good infrastructure to have an active community in two main ways; the tool being efficient & useful and clear instructions that enable involvement.
 
 Thanks to the ease of involvement and active usage of the tool, also backed by the advantage that the users are naturally developers themselves, the product is actively in constant testing. In a sense, the most of the community is potentially both the users and  contributors of the project. This fact is easily observable in the [issues section of the repository](https://github.com/psf/black/issues).
+
+## Conclusion
+
+Black "The Uncompromising Code Formatter" is a helpful tool for developers, and their target audience's being developers, naturally, provides them with a strong community presence. The owners and contributors of the project make good use of GitHub to make sure that the documentation and structure of the project is presentable and clear. In my research, I was in search of a product that is very useful in nature, has a history and future, and big community; Black checks all these boxes in a decent manner. 
