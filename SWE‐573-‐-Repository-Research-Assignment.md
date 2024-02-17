@@ -1,1 +1,1 @@
-# Black: "The Uncompromising Code Formatter"
+# Black, "The Uncompromising Code Formatter"
