@@ -42,11 +42,3 @@ I found that the initial release of this project dates back to Mar 14, 2019, and
 As explained in above topics, the project has a very good infrastructure to have an active community in two main ways; the tool being efficient & useful and clear instructions that enable involvement.
 
 Thanks to the ease of involvement and active usage of the tool, also backed by the advantage that the users are naturally developers themselves, the product is actively in constant testing. In a sense, the most of the community is potentially both the users and  contributors of the project. This fact is easily observable in the [issues section of the repository](https://github.com/psf/black/issues).
-
-
-In making the decision that Black is the repository of my choice, certain indicators played roles:
-* Clean, organized, explanatory ReadMe file
-* A project with history (from 2019) and still in progress
-* Clear instructions for contribution, usage, changes, security, license, citations etc.
-* Issues are organized, and the project is getting community support for the issues
-*   it is continuously being tested by real-life usage scenarios, and the community both as users and contributors  
