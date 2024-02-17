@@ -6,7 +6,7 @@ In my research for a super-good repository that shows characteristics of an exem
 * Individuals or organizations (companies etc.) presenting a product, seeking for feedback and/or contribution
 * Individuals or organizations offering useful tools and products to the community
 * Repositories that only contain educational content
-etc.
+and the list goes on.
 
 After this overview, I decided to look for a repository that: 
 * contains a working solution for a problem
