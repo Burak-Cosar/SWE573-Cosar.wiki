@@ -1,1 +1,5 @@
 Welcome to the SWE573-Cosar wiki!
+
+Below are the assignments I have prepared so far:
+[Assignment #1: Find a Git Repo and Write About It](https://github.com/Burak-Cosar/SWE573-Cosar/wiki/Assignment-%231:-Find-a-Git-Repo-and-Write-About-It)
+[Assignment #2: Requirements Elicitation Questions for a Community Information Management System](https://github.com/Burak-Cosar/SWE573-Cosar/wiki/Assignment-%232:-Requirements-Elicitation-Questions-for-a-Community-Information-Management-System)
