@@ -8,4 +8,6 @@ I will divide question sets into categories, namely:
 * Functional Requirements
 * Non-Functional Requirements
 
-### Domain Specific Needs, Regulations and Requirements
+While the first topic should be, preferably, answered by a community member, functional and non-functional requirements can be defined by people with different backgrounds, such as technical, business, marketing etc.
+
+## Domain Specific Needs, Regulations and Requirements
