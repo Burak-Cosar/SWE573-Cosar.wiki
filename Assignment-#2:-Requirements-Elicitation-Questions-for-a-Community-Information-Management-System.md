@@ -3,10 +3,9 @@
 ## Introduction
 For my project, I am planning to develop an information management system specifically designed for the Ultimate Frisbee community. I aim to create a system that meets the needs of players, teams, and organizers effectively.
 
-I will divide question sets into categories, namely:
+I will divide question sets into two categories, namely:
 * Domain Specific Needs, Regulations and Requirements
-* Functional Requirements
-* Non-Functional Requirements
+* Technical Requirements (Functional & Non-Functional)
 
 While the first topic should be, preferably, answered by a community member, functional and non-functional requirements can be defined by people with different backgrounds, such as technical, business, marketing etc.
 
@@ -28,3 +27,5 @@ While the first topic should be, preferably, answered by a community member, fun
 1. Are there inclusion and diversity initiatives within the Ultimate Frisbee community that the system should support or promote?
 2. How does the community handle conflict resolution or disputes, and is there a need for the system to support these processes?
 3. Are there specific recognition or reward systems for players, teams, or volunteers that we should incorporate?
+
+## Technical Requirements (Functional & Non-Functional)
