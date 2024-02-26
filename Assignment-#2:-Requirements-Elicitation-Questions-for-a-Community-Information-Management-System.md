@@ -58,4 +58,3 @@ While the first topic should be, preferably, answered by a community member, fun
 ### Maintenance and Support
 1. What are the anticipated maintenance challenges, and how can we proactively address them?
 2. How will we manage versioning, updates, and patches for the system?
-3. What support structures need to be in place for end-users and administrators of the system?
