@@ -11,7 +11,7 @@ While the first topic should be, preferably, answered by a community member, fun
 
 ## Domain Specific Needs, Regulations and Requirements
 
-### Game Specifics
+### Game Basics, Rules, Gameplay
 1. Can you describe the typical structure of Ultimate Frisbee events and tournaments? 
 2. What are the common communication channels used within the Ultimate Frisbee community?
 3. How do players and teams currently track performance and statistics?
