@@ -27,9 +27,11 @@ This document outlines the software requirements for a community platform, focus
 * As a user, I want to discover communities, so I can find groups relevant to my interests.
 * As a user, I want to label posts, so I can indicate their relevance in their categories.
 * As a user, I want to understand the purpose and focus of a community through its description, so I can decide whether to join or not.
+* As a user, I want to report unwanted behaviors of other users, so I can express my discontent with certain types of behavior.
 
 ### System
 * The platform shall comply with all relevant laws and regulations, including KVKK and GDPR.
+* The platform shall provide users with a code of conduct, outlining the wanted/unwanted behavior by the users. 
 * The platform should allow various data types for content creation including but not limited to text, photos, videos, geolocation, and various media formats.
 * The platform should offer basic and advanced search functionalities with filtering options, so users can efficiently find desired content.
 * The platform should indicate user post edits or removals so that such actions are visible to other users.
