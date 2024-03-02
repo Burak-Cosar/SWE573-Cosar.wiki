@@ -31,7 +31,8 @@ This document outlines the software requirements for a community platform, focus
 
 ### System
 * The platform shall comply with all relevant laws and regulations, including KVKK and GDPR.
-* The platform shall provide users with a code of conduct, outlining the wanted/unwanted behavior by the users. 
+* The platform shall provide users with a code of conduct, outlining the wanted/unwanted behavior by the users.
+* The platform should prohibit access to content if a visitor is not logged in. 
 * The platform should allow various data types for content creation including but not limited to text, photos, videos, geolocation, and various media formats.
 * The platform should offer basic and advanced search functionalities with filtering options, so users can efficiently find desired content.
 * The platform should indicate user post edits or removals so that such actions are visible to other users.
