@@ -39,3 +39,4 @@ This document outlines the software requirements for a community platform, focus
 * User profiles shall be designed with focus on functionality over heavy customization, prioritizing information relevant to community interactions.
 * Labels and functionalities should be accessible to all users, ensuring inclusivity and ease of use.
 * The platform will not offer direct messaging or private messaging functionalities.
+* The platform should allow joining to private communities only via invitations from moderators.
