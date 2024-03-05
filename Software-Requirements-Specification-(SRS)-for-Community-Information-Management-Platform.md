@@ -7,14 +7,14 @@ This document outlines the software requirements for a community platform, focus
 
 ### 1. Ownership and Moderation
 
-1.1 As a community's owner, I want to assign moderators to help manage the community, so I can distribute responsibilities.
-1.2 As a community owner, I want to be able to transfer ownership to another member, so I can relinquish control of the community.
-1.3 As a community owner, I want to be able to archive my community, so I can permanently remove it from the platform while keeping the existing content accessible.
-1.4 As a community owner, I want to control the privacy settings of my community, so I can choose who can join (public or private).
-1.5 As a community owner, I want to ensure unique names for my community, so it is easily identifiable.
-1.6 As a community moderator, I want to exclude disruptive users, so I can maintain a positive and healthy community environment.
-1.7 As a community moderator, I want to delete offensive content, so I can ensure the community adheres to its guidelines.
-1.8 As a community moderator, I want to manage other moderators, so I can maintain an efficient moderation team structure.
+1.1. As a community's owner, I want to assign moderators to help manage the community, so I can distribute responsibilities.
+1.2. As a community owner, I want to be able to transfer ownership to another member, so I can relinquish control of the community.
+1.3. As a community owner, I want to be able to archive my community, so I can permanently remove it from the platform while keeping the existing content accessible.
+1.4. As a community owner, I want to control the privacy settings of my community, so I can choose who can join (public or private).
+1.5. As a community owner, I want to ensure unique names for my community, so it is easily identifiable.
+1.6. As a community moderator, I want to exclude disruptive users, so I can maintain a positive and healthy community environment.
+1.7. As a community moderator, I want to delete offensive content, so I can ensure the community adheres to its guidelines.
+1.8. As a community moderator, I want to manage other moderators, so I can maintain an efficient moderation team structure.
 
 
 ### 2. Users
