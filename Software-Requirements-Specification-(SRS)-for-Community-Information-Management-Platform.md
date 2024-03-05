@@ -8,7 +8,6 @@ This document outlines the software requirements for a community platform, focus
 ### 1. Ownership and Moderation
 
 1.1 As a community's owner, I want to assign moderators to help manage the community, so I can distribute responsibilities.
-
 1.2 As a community owner, I want to be able to transfer ownership to another member, so I can relinquish control of the community.
 
 1.3 As a community owner, I want to be able to archive my community, so I can permanently remove it from the platform while keeping the existing content accessible.
