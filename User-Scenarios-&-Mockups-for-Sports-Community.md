@@ -6,19 +6,19 @@ He registers to the website. Then, adds a new profile photo of him from a frisbe
 
 ![Scenario 1 - Welcome](https://github.com/Burak-Cosar/SWE573-Cosar/blob/main/assets/1.welcome.png)
 
-![Scenario 1 - Register](https://github.com/Burak-Cosar/SWE573-Cosar/blob/main/assets/1.register.png)
+![Scenario 1 - Register](https://github.com/Burak-Cosar/SWE573-Cosar/blob/main/assets/2.register.png)
 
-![Scenario 1 - Login](https://github.com/Burak-Cosar/SWE573-Cosar/blob/main/assets/1.login.png)
+![Scenario 1 - Login](https://github.com/Burak-Cosar/SWE573-Cosar/blob/main/assets/3.login.png)
 
-![Scenario 1 - Home](https://github.com/Burak-Cosar/SWE573-Cosar/blob/main/assets/1.home.png)
+![Scenario 1 - Home](https://github.com/Burak-Cosar/SWE573-Cosar/blob/main/assets/4.home.png)
 
-![Scenario 1 - Profile](https://github.com/Burak-Cosar/SWE573-Cosar/blob/main/assets/1.profile.png)
+![Scenario 1 - Profile](https://github.com/Burak-Cosar/SWE573-Cosar/blob/main/assets/5.profile.png)
 
-![Scenario 1 - Create Community](https://github.com/Burak-Cosar/SWE573-Cosar/blob/main/assets/1.create_community.png)
+![Scenario 1 - Create Community](https://github.com/Burak-Cosar/SWE573-Cosar/blob/main/assets/6.create_community.png)
 
-![Scenario 1 - Community](https://github.com/Burak-Cosar/SWE573-Cosar/blob/main/assets/1.community.png)
+![Scenario 1 - Community](https://github.com/Burak-Cosar/SWE573-Cosar/blob/main/assets/7.community.png)
 
-![Scenario 1 - Create Template](https://github.com/Burak-Cosar/SWE573-Cosar/blob/main/assets/1.create_template.png)
+![Scenario 1 - Create Template](https://github.com/Burak-Cosar/SWE573-Cosar/blob/main/assets/8.create_template.png)
 
 **Scenario 2**
 
