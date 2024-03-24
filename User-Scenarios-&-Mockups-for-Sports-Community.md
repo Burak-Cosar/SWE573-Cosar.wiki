@@ -20,7 +20,7 @@ He registers to the website. Then, adds a new profile photo of him from a frisbe
 
 ![Scenario 1 - Create Template](https://github.com/Burak-Cosar/SWE573-Cosar/blob/main/assets/scenario1/8.create_template.png)
 
-![Scenario 1 - Post](https://github.com/Burak-Cosar/SWE573-Cosar/blob/main/assets/scenario1/9.create_post.png)
+![Scenario 1 - Post](https://github.com/Burak-Cosar/SWE573-Cosar/blob/main/assets/scenario1/9.createpost.png)
 
 **Scenario 2**
 
