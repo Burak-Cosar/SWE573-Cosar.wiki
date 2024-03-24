@@ -20,7 +20,7 @@ This document outlines the software requirements for a community platform, focus
 
 **Downvote:** An action that a user can take to express negative feedback or disagreement with a post or comment. It can affect the visibility of the content negatively.
 
-**The System:** Refers to the entire software platform and infrastructure that supports the community platform, including the frontend user interface, backend databases, and the algorithms that control features like content visibility and community recommendations.
+**The Platform:** Refers to the entire software platform and infrastructure that supports the community platform, including the frontend user interface, backend databases, and the algorithms that control features like content visibility and community recommendations.
 
 ## User Stories
 
