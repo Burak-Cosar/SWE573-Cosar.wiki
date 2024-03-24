@@ -79,7 +79,7 @@ This document outlines the software requirements for a community platform, focus
 
 3.4 Users shall join communities to connect with and engage people who share their interests.
 
-3.5 Users shall express their opinions through likes, comments, upvotes, and downvotes to participate and contribute to the community.
+3.5 Users shall express their opinions through comments, upvotes, and downvotes to participate and contribute to the community.
 
 3.6 Users shall maintain a level of anonymity while having the option to personalize their profile, choosing how much information they share.
 
