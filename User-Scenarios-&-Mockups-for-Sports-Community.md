@@ -14,9 +14,9 @@ He registers to the website. Then, adds a new profile photo of him from a frisbe
 
 ![Scenario 1 - Profile](https://github.com/Burak-Cosar/SWE573-Cosar/blob/main/assets/scenario1/5.profile.png)
 
-![Scenario 1 - Create Community](https://github.com/Burak-Cosar/SWE573-Cosar/blob/main/assets/scenario1/6.create_community.png)
+![Scenario 1 - Create Community](https://github.com/Burak-Cosar/SWE573-Cosar/blob/main/assets/scenario1/6.create_a_community.png)
 
-![Scenario 1 - Community](https://github.com/Burak-Cosar/SWE573-Cosar/blob/main/assets/scenario1/7.community.png)
+![Scenario 1 - Community](https://github.com/Burak-Cosar/SWE573-Cosar/blob/main/assets/scenario1/7.ulti_community.png)
 
 ![Scenario 1 - Create Template](https://github.com/Burak-Cosar/SWE573-Cosar/blob/main/assets/scenario1/8.create_template.png)
 
