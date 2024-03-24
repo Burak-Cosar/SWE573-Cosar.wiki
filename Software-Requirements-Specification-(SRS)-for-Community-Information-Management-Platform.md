@@ -62,11 +62,13 @@ This document outlines the software requirements for a community platform, focus
 
 2.4 Community owners shall control the privacy settings of their community, choosing who can join (public or private).
 
-2.5 Community moderators shall have the ability to exclude disruptive users to maintain a positive and healthy community environment.
+2.5 Community owners' authorities shall encompass that of community moderators.
 
-2.6 Community moderators shall delete offensive content to ensure the community adheres to its guidelines.
+2.6 Community moderators shall have the ability to exclude disruptive users to maintain a positive and healthy community environment.
 
-2.7 Community moderators shall manage other moderators to maintain an efficient moderation team structure.
+2.7 Community moderators shall delete offensive content to ensure the community adheres to its guidelines.
+
+2.8 Community moderators shall manage other moderators to maintain an efficient moderation team structure.
 
 ### 3. Users
 3.1 Users shall register with a username and password to create an account and access the platform.
