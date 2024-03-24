@@ -32,6 +32,6 @@ Upon registration, he makes a search for communities with the following keyword 
 
 ![Scenario 2 - Search](https://github.com/Burak-Cosar/SWE573-Cosar/blob/main/assets/scenario2/3.search.png)
 
-![Scenario 2 - Community](https://github.com/Burak-Cosar/SWE573-Cosar/blob/main/assets/scenario2/4.community.png)
+![Scenario 2 - Community](https://github.com/Burak-Cosar/SWE573-Cosar/blob/main/assets/scenario2/4.community_page.png)
 
 ![Scenario 2 - Post](https://github.com/Burak-Cosar/SWE573-Cosar/blob/main/assets/scenario2/5.post.png)
