@@ -2,7 +2,7 @@
 
 Emre Murat is an ultimate frisbee player in Turkey. Being one of the most experienced players, he takes part in various activities, organizations and meetings whose scope vary from small to country-wide. In the latest country-wide representatives meeting, it is decided that, for better representation of the community and better interaction within the organization, the committee will create social media and community channels across the Web. Emre Murat is assigned with the creation of “Ultimate Frisbee Turkey” community in our Website “SportsHub”.
 
-He registers to the website. Then, adds a new profile photo of him from a frisbee game. He goes on to create a community page called “Ultimate Frisbee Turkey”.  Upon creation, he sees that he can create a post template for his channel. He decides to create one, and calls it “Tournament Announcement Template”, which includes the following fields: Title (Text), Description (Text), Date, Geolocation.
+He registers to the website. Then, adds a new profile photo of him from a frisbee game. He goes on to create a community page called “Ultimate Frisbee Turkey”.  Upon creation, he sees that he can create a post template for his channel. He decides to create one, and calls it “Tournament Announcement Template”, which includes the following fields: Title (Text), Description (Text), Image, Date, Geolocation.
 
 ![Scenario 1 - Welcome](https://github.com/Burak-Cosar/SWE573-Cosar/blob/main/assets/scenario1/1.welcome.png)
 
