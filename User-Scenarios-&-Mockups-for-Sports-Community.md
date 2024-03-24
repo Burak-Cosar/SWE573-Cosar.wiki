@@ -4,21 +4,21 @@ Emre Murat is an ultimate frisbee player in Turkey. Being one of the most experi
 
 He registers to the website. Then, adds a new profile photo of him from a frisbee game. He goes on to create a community page called “Ultimate Frisbee Turkey”.  Upon creation, he sees that he can create a post template for his channel. He decides to create one, and calls it “Tournament Announcement Template”, which includes the following fields: Image, Date, Text, Geolocation.
 
-![Scenario 1 - Welcome](https://github.com/Burak-Cosar/SWE573-Cosar/blob/main/assets/1.welcome.png)
+![Scenario 1 - Welcome](https://github.com/Burak-Cosar/SWE573-Cosar/blob/main/assets/scenario1/1.welcome.png)
 
-![Scenario 1 - Register](https://github.com/Burak-Cosar/SWE573-Cosar/blob/main/assets/2.register.png)
+![Scenario 1 - Register](https://github.com/Burak-Cosar/SWE573-Cosar/blob/main/assets/scenario1/2.register.png)
 
-![Scenario 1 - Login](https://github.com/Burak-Cosar/SWE573-Cosar/blob/main/assets/3.login.png)
+![Scenario 1 - Login](https://github.com/Burak-Cosar/SWE573-Cosar/blob/main/assets/scenario1/3.login.png)
 
-![Scenario 1 - Home](https://github.com/Burak-Cosar/SWE573-Cosar/blob/main/assets/4.home.png)
+![Scenario 1 - Home](https://github.com/Burak-Cosar/SWE573-Cosar/blob/main/assets/scenario1/4.home.png)
 
-![Scenario 1 - Profile](https://github.com/Burak-Cosar/SWE573-Cosar/blob/main/assets/5.profile.png)
+![Scenario 1 - Profile](https://github.com/Burak-Cosar/SWE573-Cosar/blob/main/assets/scenario1/5.profile.png)
 
-![Scenario 1 - Create Community](https://github.com/Burak-Cosar/SWE573-Cosar/blob/main/assets/6.create_community.png)
+![Scenario 1 - Create Community](https://github.com/Burak-Cosar/SWE573-Cosar/blob/main/assets/scenario1/6.create_community.png)
 
-![Scenario 1 - Community](https://github.com/Burak-Cosar/SWE573-Cosar/blob/main/assets/7.community.png)
+![Scenario 1 - Community](https://github.com/Burak-Cosar/SWE573-Cosar/blob/main/assets/scenario1/7.community.png)
 
-![Scenario 1 - Create Template](https://github.com/Burak-Cosar/SWE573-Cosar/blob/main/assets/8.create_template.png)
+![Scenario 1 - Create Template](https://github.com/Burak-Cosar/SWE573-Cosar/blob/main/assets/scenario1/8.create_template.png)
 
 **Scenario 2**
 
