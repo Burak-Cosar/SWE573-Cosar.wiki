@@ -6,6 +6,20 @@ He registers to the website. Then, adds a new profile photo of him from a frisbe
 
 ![Scenario 1 - Welcome](https://github.com/Burak-Cosar/SWE573-Cosar/blob/main/assets/1.welcome.png)
 
+![Scenario 1 - Register](https://github.com/Burak-Cosar/SWE573-Cosar/blob/main/assets/1.register.png)
+
+![Scenario 1 - Login](https://github.com/Burak-Cosar/SWE573-Cosar/blob/main/assets/1.login.png)
+
+![Scenario 1 - Home](https://github.com/Burak-Cosar/SWE573-Cosar/blob/main/assets/1.home.png)
+
+![Scenario 1 - Profile](https://github.com/Burak-Cosar/SWE573-Cosar/blob/main/assets/1.profile.png)
+
+![Scenario 1 - Create Community](https://github.com/Burak-Cosar/SWE573-Cosar/blob/main/assets/1.create_community.png)
+
+![Scenario 1 - Community](https://github.com/Burak-Cosar/SWE573-Cosar/blob/main/assets/1.community.png)
+
+![Scenario 1 - Create Template](https://github.com/Burak-Cosar/SWE573-Cosar/blob/main/assets/1.create_template.png)
+
 **Scenario 2**
 
 Burak is an American Football player who recently graduated from university. No longer a student, he needs to find himself a club to continue playing. He hears about “SportsHub” Website and wants to discover whether there is a community of American Football players in there.
