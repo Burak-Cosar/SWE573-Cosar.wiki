@@ -25,3 +25,13 @@ He registers to the website. Then, adds a new profile photo of him from a frisbe
 Burak is an American Football player who recently graduated from university. No longer a student, he needs to find himself a club to continue playing. He hears about “SportsHub” Website and wants to discover whether there is a community of American Football players in there.
 
 Upon registration, he makes a search for communities with the following keyword “American Football”. The search returns various results, some of which are American Football teams and others are relevant organizations of the sport. He enters the community called “American Football Turkey” and sees that there is a post among the pinned ones, with the title “Teams Looking for Players”. He opens the post, sees that there is a fitting team that is training in a nearby location to his home. He writes a comment under the post that he is interested in the position listed for “Bosphorus Giants”.
+
+![Scenario 2 - Register](https://github.com/Burak-Cosar/SWE573-Cosar/blob/main/assets/scenario2/1.register.png)
+
+![Scenario 2 - Login](https://github.com/Burak-Cosar/SWE573-Cosar/blob/main/assets/scenario2/2.login.png)
+
+![Scenario 2 - Search](https://github.com/Burak-Cosar/SWE573-Cosar/blob/main/assets/scenario2/3.search.png)
+
+![Scenario 2 - Community](https://github.com/Burak-Cosar/SWE573-Cosar/blob/main/assets/scenario2/4.community.png)
+
+![Scenario 2 - Post](https://github.com/Burak-Cosar/SWE573-Cosar/blob/main/assets/scenario2/5.post.png)
