@@ -6,6 +6,6 @@ Below are the assignments I have prepared so far:
 
 [Assignment #2: Requirements Elicitation Questions for a Community Information Management System](https://github.com/Burak-Cosar/SWE573-Cosar/wiki/Assignment-%232:-Requirements-Elicitation-Questions-for-a-Community-Information-Management-System)
 
-[Software Requirements Specification (SRS) for Community Information Management Platform](https://github.com/Burak-Cosar/SWE573-Cosar/wiki/Software-Requirements-Specification-(SRS)-for-Community-Information-Management-Platform)
+[Assignment #3: Software Requirements Specification (SRS) for Community Information Management Platform](https://github.com/Burak-Cosar/SWE573-Cosar/wiki/Software-Requirements-Specification-(SRS)-for-Community-Information-Management-Platform)
 
-[Mock Ups for CIMS](https://github.com/Burak-Cosar/SWE573-Cosar/wiki/Mock-Ups-for-CIMS)
+[Assignment #4: User Scenarios & Mockups for Sports Community](https://github.com/Burak-Cosar/SWE573-Cosar/wiki/User-Scenarios-&-Mockups-for-Sports-Community)
