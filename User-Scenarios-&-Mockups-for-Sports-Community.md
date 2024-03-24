@@ -20,6 +20,8 @@ He registers to the website. Then, adds a new profile photo of him from a frisbe
 
 ![Scenario 1 - Create Template](https://github.com/Burak-Cosar/SWE573-Cosar/blob/main/assets/scenario1/8.create_template.png)
 
+![Scenario 1 - Post](https://github.com/Burak-Cosar/SWE573-Cosar/blob/main/assets/scenario1/9.post.png)
+
 **Scenario 2**
 
 Burak is an American Football player who recently graduated from university. No longer a student, he needs to find himself a club to continue playing. He hears about “SportsHub” Website and wants to discover whether there is a community of American Football players in there.
