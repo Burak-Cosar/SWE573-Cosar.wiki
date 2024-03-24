@@ -1,4 +1,4 @@
-**Scenario 1**
+## **Scenario 1**
 
 Emre Murat is an ultimate frisbee player in Turkey. Being one of the most experienced players, he takes part in various activities, organizations and meetings whose scope vary from small to country-wide. In the latest country-wide representatives meeting, it is decided that, for better representation of the community and better interaction within the organization, the committee will create social media and community channels across the Web. Emre Murat is assigned with the creation of “Ultimate Frisbee Turkey” community in our Website “SportsHub”.
 
@@ -22,7 +22,7 @@ He registers to the website. Then, adds a new profile photo of him from a frisbe
 
 ![Scenario 1 - Post](https://github.com/Burak-Cosar/SWE573-Cosar/blob/main/assets/scenario1/9.createpost.png)
 
-**Scenario 2**
+## **Scenario 2**
 
 Burak is an American Football player who recently graduated from university. No longer a student, he needs to find himself a club to continue playing. He hears about “SportsHub” Website and wants to discover whether there is a community of American Football players in there.
 
