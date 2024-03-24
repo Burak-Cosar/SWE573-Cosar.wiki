@@ -22,7 +22,7 @@ This document outlines the software requirements for a community platform, focus
 
 **The Platform:** Refers to the entire software platform and infrastructure that supports the community platform, including the frontend user interface, backend databases, and the algorithms that control features like content visibility and community recommendations.
 
-## User Stories
+## Requirements
 
 ### 1. The Platform
 1.1 The platform shall comply with all relevant laws and regulations, including KVKK and GDPR.
