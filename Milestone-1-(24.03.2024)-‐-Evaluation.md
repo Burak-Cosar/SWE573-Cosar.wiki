@@ -6,7 +6,7 @@ In the beginning of this project, I approached each task individually, separate 
 
 Looking back, I see two problems with this way of thinking:
 * Available time period is not something to assume, but something to plan and create
-* As one task gets left behind, what enables aa efficient revisit to it is the time and effort initially put into it
+* As one task gets left behind, what enables an efficient revisit to it is the time and effort initially put into it
 
 Initially, I wrote some of the requirements as user stories, and then wanted to make a switch to shall statements and ended up with a mixed document, which was in my to do, to fix these.
 
