@@ -12,4 +12,4 @@ Below are the assignments I have prepared so far:
 
 [Assignment #5: Use Case Diagram](https://github.com/Burak-Cosar/SWE573-Cosar/wiki/Platform-Design)
 
-[Evaluation - Milestone 1 (24.03.2024)](https://github.com/Burak-Cosar/SWE573-Cosar/wiki/Milestone-1-(24.03.2024)-%E2%80%90-Evaluation)
+[Evaluation - Milestone 1 (24.03.2024)](https://github.com/Burak-Cosar/SWE573-Cosar/wiki/Evaluation-%E2%80%90-Milestone-1-(24.03.2024))
