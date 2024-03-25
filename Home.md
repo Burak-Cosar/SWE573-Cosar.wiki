@@ -11,3 +11,5 @@ Below are the assignments I have prepared so far:
 [Assignment #4: User Scenarios & Mockups for Sports Community](https://github.com/Burak-Cosar/SWE573-Cosar/wiki/User-Scenarios-&-Mockups-for-Sports-Community)
 
 [Assignment #5: Use Case Diagram](https://github.com/Burak-Cosar/SWE573-Cosar/wiki/Platform-Design)
+
+[Milestone 1 (24.03.2024) ‐ Evaluation](https://github.com/Burak-Cosar/SWE573-Cosar/wiki/Milestone-1-(24.03.2024)-%E2%80%90-Evaluation)
