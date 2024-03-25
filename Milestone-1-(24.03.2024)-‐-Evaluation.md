@@ -10,7 +10,7 @@ Looking back, I see two problems with this way of thinking:
 
 Initially, I wrote some of the requirements as user stories, and then wanted to make a switch to shall statements and ended up with a mixed document, which was in my to do, to fix these.
 
-As I progressed to make the mockups of the software, I noticed that there are untold things in the requirements which unveil as I imagined the way the application would actually work, partly due to the visual aspect of mockups. Then, I decided to make the mockups "sketchy" for the moment being, as apparently I will need to revisit the mockups after I revisit the requirements and understand more about the project.
+As I progressed to make the mockups of the software, I noticed that there are untold things in the requirements which unveiled as I imagined the way the application would actually work, partly due to the visual aspect of mockups. Then, I decided to make the mockups "sketchy" for the moment being, as apparently I will need to revisit the mockups after I revisit the requirements and understand more about the project.
 
 After this build up, in preparation of the milestone, there were things to fix (requirements, user scenarios, mockups) and things to create (design, planning). In proportion with the time availability I had:
 * I fixed the requirements format and made some additions
