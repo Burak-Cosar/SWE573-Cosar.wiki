@@ -5,8 +5,8 @@
 In the beginning of this project, I approached each task individually, separate from the big picture. Initially, I started working on the requirements based on the audio recording provided, covering what the customer wanted. Covering only the visible parts was partly due to the assumption that I would get back and work on the requirements in a much detailed manner, when a fitting time period is available. 
 
 Looking back, I see two problems with this way of thinking:
-1. Available time period is not something to assume, but something to plan and create
-2. As one task gets left behind, what enables aa efficient revisit to it is the time and effort initially put into it
+* Available time period is not something to assume, but something to plan and create
+* As one task gets left behind, what enables aa efficient revisit to it is the time and effort initially put into it
 
 Initially, I wrote some of the requirements as user stories, and then wanted to make a switch to shall statements and ended up with a mixed document, which was in my to do, to fix these.
 
