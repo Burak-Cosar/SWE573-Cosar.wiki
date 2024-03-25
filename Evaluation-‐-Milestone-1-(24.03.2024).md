@@ -1,4 +1,4 @@
-# Milestone 1 (24.03.2024) - Evaluation
+# Evaluation - Milestone 1 (24.03.2024)
 
 24 March 2024 marked the initial milestone of Community Information Management System project. The deliverables were the repository, the requirements, the designs and the plan.
 
