@@ -16,11 +16,11 @@ This document outlines the software requirements for a community platform, focus
 
 **Comment:** A response or reaction to a post made by a user. Comments allow for interaction and discussion directly related to the original post content.
 
-**Upvote:** An action that a user can take to express positive feedback or agreement with a post or comment. It typically increases the visibility of the content.
+**Upvote:** An action that a user can take to express positive feedback or agreement with a post or comment.
 
-**Downvote:** An action that a user can take to express negative feedback or disagreement with a post or comment. It can affect the visibility of the content negatively.
+**Downvote:** An action that a user can take to express negative feedback or disagreement with a post or comment.
 
-**The Platform:** Refers to the entire software platform and infrastructure that supports the community platform, including the frontend user interface, backend databases, and the algorithms that control features like content visibility and community recommendations.
+**The Platform:** Refers to the entire software platform and infrastructure that supports the community platform, including the frontend user interface, backend databases, and the algorithms.
 
 ## Requirements
 
