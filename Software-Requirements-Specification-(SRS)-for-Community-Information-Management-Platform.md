@@ -4,17 +4,17 @@
 This document outlines the software requirements for a community platform, focusing on ownership and moderation, user interaction, community features, and general requirements to ensure compliance and user engagement.
 
 ## Glossary
-**User:** An individual who has registered and is participating in the platform. They can create, engage with content (such as posts and comments), join communities, and interact with other users.
+**User:** An individual who has registered and is participating in the platform. They can create, engage with content, join communities, and interact with other users.
 
-**Community:** A group or forum within the platform where users can post content, discuss topics, and share information related to a specific interest or theme.
+**Community:** A channel within the platform where users can post content, discuss topics, and share information related to a specific interest or theme.
 
-**Community Owner:** A user who has created a community. They have administrative rights over the community, including setting its rules, appointing moderators, and managing membership.
+**Community Owner:** A user who has created a community. They have administrative rights over the community, including setting its rules, appointing moderators, managing membership and creating post templates.
 
 **Community Moderator:** A user appointed by the community owner to help enforce community guidelines, manage content, and address user issues within the community.
 
-**Post:** Content created by a user within a community. It can include text, images, videos, and links, and is meant for other community members to view, engage with, and discuss.
+**Post:** Content created by a user within a community. It can include various data types depending on the community templates and is meant for other community members to view, engage with, and discuss.
 
-**Comment:** A response or reaction to a post made by a user. Comments allow for interaction and discussion directly related to the original post content.
+**Comment:** A response to a post made by a user. Comments allow for interaction and discussion directly related to the original post content.
 
 **Upvote:** An action that a user can take to express positive feedback or agreement with a post or comment.
 
