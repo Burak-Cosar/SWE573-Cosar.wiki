@@ -24,7 +24,7 @@ This document outlines the software requirements for a community platform, focus
 
 ## Requirements
 
-1. The System
+### 1. The System
  
 1.1. The system shall provide user with a registration feature with username, email and password.
  
@@ -42,7 +42,7 @@ This document outlines the software requirements for a community platform, focus
  
 1.8. The system shall showcase the popular and recent activities in the home page of the application.
 
-2. Users
+### 2. Users
  
 2.1. Users shall be able to log in with their username and password to access their account and interact with the platform.
  
@@ -56,7 +56,7 @@ This document outlines the software requirements for a community platform, focus
  
 2.6. Users shall be able to create communities and become community owner of the created community so that the management of the community is assigned.
 
-3. Ownership and Moderation
+### 3. Ownership and Moderation
  
 3.1. A user shall become the community owner of a community they created.
  
@@ -78,7 +78,7 @@ This document outlines the software requirements for a community platform, focus
  
 3.10. Community moderators shall have the ability to exclude (ban) users and to revert this action so that a community environment can be maintained.
 
-4. Communities
+### 4. Communities
  
 4.1. A community shall have a unique name.
  
@@ -98,7 +98,7 @@ This document outlines the software requirements for a community platform, focus
  
 4.9. Users shall be able to leave a community if they are members.
 
-5. Posts
+### 5. Posts
  
 5.1. Users shall be able to create posts in the communities they are included.
  
