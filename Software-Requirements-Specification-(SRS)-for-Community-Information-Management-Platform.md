@@ -54,7 +54,7 @@ This document outlines the software requirements for a community platform, focus
  
 2.5. Users shall be able to join public communities so that they can create posts, comments and reactions in that community.
  
-2.6. Users shall be able to create communities and become community owner of the created community so that the management of the community is assigned.
+2.6. Users shall be able to create communities and become community owner of the created community.
 
 ### 3. Ownership and Moderation
  
@@ -100,7 +100,7 @@ This document outlines the software requirements for a community platform, focus
 
 ### 5. Posts
  
-5.1. Users shall be able to create posts in the communities they are included.
+5.1. Users shall be able to create posts in the communities they are members of.
  
 5.2. Posts shall be created based on available templates in the community.
  
