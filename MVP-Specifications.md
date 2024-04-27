@@ -5,9 +5,7 @@ In the MVP of SocialHub application, following features are implemented (for ref
 1. The System
 
 1.1. The system shall provide user with a registration feature with username, email and password.
-
 1.2. The system shall allow user to log in with username and password.
-
 1.3. The system shall prohibit access to content for visitors who are not logged in.
 
 
