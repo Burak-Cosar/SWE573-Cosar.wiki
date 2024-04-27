@@ -2,7 +2,7 @@
 
 In the MVP of SocialHub application, following features are implemented (for reference, based on documented requirements):
 
-1. The System
+**1. The System**
 
 1.1. The system shall provide user with a registration feature with username, email and password.
 
@@ -12,7 +12,7 @@ In the MVP of SocialHub application, following features are implemented (for ref
 
 
 
-2. Users
+**2. Users**
 
 2.1. Users shall be able to log in with their username and password to access their account and interact with the platform.
 
@@ -24,13 +24,13 @@ In the MVP of SocialHub application, following features are implemented (for ref
 
 
 
-3. Ownership and Moderation
+**3. Ownership and Moderation**
 
 3.1. A user shall become the community owner of a community they created.
 
 
 
-4. Communities
+**4. Communities**
 
 4.1. A community shall have a unique name.
 
@@ -44,7 +44,7 @@ In the MVP of SocialHub application, following features are implemented (for ref
 
 
 
-5. Posts
+**5. Posts**
 
 5.1. Users shall be able to create posts in the communities they are members of.
 
