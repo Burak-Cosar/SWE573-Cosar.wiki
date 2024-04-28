@@ -1,5 +1,7 @@
 # SocialHub: MVP Specifications
 
+MVP Deployed: http://13.53.130.85/
+
 In the MVP of SocialHub application, following features are implemented (for reference, based on documented requirements):
 
 **1. The System**
