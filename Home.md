@@ -15,3 +15,5 @@ Below are the assignments I have prepared so far:
 [Evaluation - Milestone 1 (24.03.2024)](https://github.com/Burak-Cosar/SWE573-Cosar/wiki/Evaluation-%E2%80%90-Milestone-1-(24.03.2024))
 
 [MVP Specifications](https://github.com/Burak-Cosar/SWE573-Cosar/wiki/MVP-Specifications)
+
+[Milestone Report: MVP](https://github.com/Burak-Cosar/SWE573-Cosar/wiki/Milestone-Report:-MVP)
