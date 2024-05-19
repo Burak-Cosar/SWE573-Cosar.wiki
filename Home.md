@@ -18,4 +18,4 @@ Below are the assignments I have prepared so far:
 
 [Milestone Report: MVP](https://github.com/Burak-Cosar/SWE573-Cosar/wiki/Milestone-Report:-MVP)
 
-[Final Report: MVP](https://github.com/Burak-Cosar/SWE573-Cosar/blob/main/deliverables/Swe573%20Spring%202024%20-%20Final%20Project%20Report%20-%20Burak%20Co%C5%9Far.pdf)
+[Final Deliverable Report: SocialHub](https://github.com/Burak-Cosar/SWE573-Cosar/blob/main/deliverables/Swe573%20Spring%202024%20-%20Final%20Project%20Report%20-%20Burak%20Co%C5%9Far.pdf)
